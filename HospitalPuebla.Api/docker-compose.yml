@@ -1,0 +1,28 @@
+services:
+  hospitalpuebla.api:
+    image: ${DOCKER_REGISTRY-}hospitalpueblaapi
+    build:
+      context: .
+      dockerfile: HospitalPuebla.Api/Dockerfile
+    depends_on:
+      - sqlserverhospital
+    environment:
+      - DBOptions__ConnectionString=Server=sqlserver;Database=CrashDb;User=sa;Password=Passw0rd1;TrustServerCertificate=True;Encrypt=False;
+  
+  sqlserverhospital:
+    container_name: serverhospital
+    hostname: serverhospital
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: 'Y'
+      MSSQL_SA_PASSWORD: 'Passw0rd1'
+      MSSQL_DATA_DIR: /var/opt/mssql/data
+      MSSQL_PID: 'Developer'
+      MSSQL_TCP_PORT: 1434
+    ports:
+      - "1434:1434"
+    volumes:
+      - sqlserverdatahospital:/var/opt/mssql
+-
+volumes:
+  sqlserverdatahospital:

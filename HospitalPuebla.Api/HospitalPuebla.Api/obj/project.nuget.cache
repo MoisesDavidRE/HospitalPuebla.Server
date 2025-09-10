@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "owjS73tD4tc=",
+  "success": true,
+  "projectFilePath": "C:\\Codeland\\Projects\\HospitalPuebla\\HospitalPuebla.Api\\HospitalPuebla.Api\\HospitalPuebla.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Moise\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\Moise\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Moise\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

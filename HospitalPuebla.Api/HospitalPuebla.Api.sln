@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HospitalPuebla.Api", "HospitalPuebla.Api\HospitalPuebla.Api.csproj", "{8ACA9705-8349-4CB2-9610-9F555202761A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Features", "Features", "{4F0D1E27-7D00-47B6-88A2-B09FDC0A7CF0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{985F41E2-0393-4E26-808C-7D5026FEAA25}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Transactions", "Transactions", "{855FF27D-6A7A-4E45-98D9-6ADECEAA8DF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "External Services", "External Services", "{61366024-F733-4069-B49F-4BCD2E3D7901}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8ACA9705-8349-4CB2-9610-9F555202761A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8ACA9705-8349-4CB2-9610-9F555202761A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8ACA9705-8349-4CB2-9610-9F555202761A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8ACA9705-8349-4CB2-9610-9F555202761A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{985F41E2-0393-4E26-808C-7D5026FEAA25} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{855FF27D-6A7A-4E45-98D9-6ADECEAA8DF4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{61366024-F733-4069-B49F-4BCD2E3D7901} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {431DBBF0-7384-4DBB-BC5E-49745331C1AE}
+	EndGlobalSection
+EndGlobal

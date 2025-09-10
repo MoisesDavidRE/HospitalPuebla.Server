@@ -1,0 +1,6 @@
+@HospitalPuebla.Api_HostAddress = http://localhost:5094
+
+GET {{HospitalPuebla.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
